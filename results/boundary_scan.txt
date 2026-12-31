@@ -1,0 +1,17 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+Paper: Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints
+Date: 2026-12-30
+
+## Theorem 1 (Exact One-Site and Two-Site Regimes, All N >= 1, lambda >= 2/sqrt(5))
+1. Zero sequence (u = 0): ||u||_2 = 0, E(u) = 0, ||u||_1 = 0; 0 <= 0 holds trivially.
+2. Chain length N = 1: for every lambda >= 0 and every u_1 in R, E(u) = u_1^2 and ||u||_2 ||u||_1 = u_1^2, so E(u) + lambda ||u||_2 ||u||_1 = (1 + lambda) u_1^2 holds with equality across all lambda >= 0; C_1(lambda) = 1 / (1 + lambda), uniquely attained up to nonzero scalar by (0, 1).
+3. Unpenalized limit for N = 2 (lambda = 0): as lambda decreases below 2/sqrt(5), t increases above 1/2 along the two-site branch up to t_* = (sqrt(5) - 1)/2 > 1/2, where lambda(t_*) = 0, F(t_*) = (3 - sqrt(5))/2, and C_2(0) = (3 + sqrt(5))/2, proved directly from the 2x2 Dirichlet-Neumann Laplacian L_2 (eigenvalues (3 +/- sqrt(5))/2, lowest eigenline (1, t_*)^T in reverse order). For N >= 3, lambda = 0 lies below the second breakpoint 2/sqrt(5) and activates support sizes s >= 3.
+4. First breakpoint (lambda = 2, t = 0): the one-site constant 1/(1 + 2) = 1/3 matches 1/F(0) = 1/3, and the two-site extremizer (0, ..., 0, t, 1) at t = 0 coincides with the Kronecker delta (0, ..., 0, 1); thus uniqueness up to sign and scaling holds at the breakpoint lambda = 2 as well.
+5. Second breakpoint (lambda = 2/sqrt(5), t = 1/2): at t = 1/2, mu(1/2) = 1, F(1/2) = 8/5, C_N(2/sqrt(5)) = 5/8, and the tail inequality x_2 <= h = 1/sqrt(5) holds with exact equality for every N >= 2. Support sizes s >= 3 remain strictly excluded even at the endpoint lambda = 2/sqrt(5) because difference propagation forces 1 = sum x_j^2 > 5 h^2, i.e., lambda < 2/sqrt(5) strictly.
+
+## Theorem 2 (Global All-N Proof and Naive PSD Obstruction)
+1. Non-monotone and signed sequences: if u_{k-1} u_k < 0 for any k, E(|u|) < E(u) strictly; if |u| fails to be nondecreasing on 1..N, the gap-crossing inequality yields a strictly smaller energy unless every nontrivial gap is crossed once without gap merging. Once |u| is nondecreasing, its positive support is a contiguous terminal block {N - s + 1, ..., N}, so any sign change within the support occurs at adjacent nonzero sites and strictly raises energy.
+2. Tail boundary condition (s < N vs s = N): varying coordinates inside the nonnegative orthant with l2 normalization forces the KKT equality (2 - mu) x_j - x_{j-1} - x_{j+1} = -h on 1 <= j <= s and the one-sided first-variation inequality x_s <= h whenever s < N (vanishing coordinates k > s admit only nonnegative perturbations).
+3. Support exclusion (s = 3 vs s >= 4): for s = 3, (2 - mu)^2 > 1 forces mu < 1 and x_1 > 2h, x_2 > h, hence 1 >= x_1^2 + x_2^2 > 5 h^2; for s >= 4, (2 - mu)^2 > 2 and 0 < mu < 2 force 2 - mu > 7/5, mu < 3/5, 5 mu^2 < 2, and x_1, x_2 >= h/mu, hence 1 >= 2 h^2 / mu^2 > 5 h^2. Both strictly exclude lambda >= 2/sqrt(5).
+4. Naive fixed-size PSD obstruction: at N = s = 2, t = 1/4, the matrix M_v = L_2 + h(1 v^T + v 1^T) - F I_2 annihilates v = (4, 1)/sqrt(17) yet has trace tr(M_v) = -1/3 and Rayleigh quotient -1/3 on w = (-1, 4)/sqrt(17); for N >= 3, padding v in reverse coordinates as (1, t, 0, ...)/sqrt(1 + t^2) and testing w = (e_2 + e_3)/sqrt(2) gives w^T M_v w = -(2 - 4t + t^2(1 - t))/((1 - t)(1 + t^2)) < 0 across all t in [0, 1/2].

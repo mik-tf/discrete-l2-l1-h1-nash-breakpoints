@@ -1,0 +1,86 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "25f0052c05c314940315b960a744afcdb72ee8ff92c0a7ff49ecd339be913b5a",
+  "lines": 101,
+  "theorems": [
+    "DiscreteNash.abs_energy_le",
+    "DiscreteNash.abs_energy_lt_of_sign_change",
+    "DiscreteNash.monotone_rearrangement_energy_le",
+    "DiscreteNash.twoSite_lambda_strictAnti",
+    "DiscreteNash.twoSite_breakpoints",
+    "DiscreteNash.twoSite_attains",
+    "DiscreteNash.n1_sharp_eq",
+    "DiscreteNash.n2_branch_ineq",
+    "DiscreteNash.n2_breakpoint_ineq",
+    "DiscreteNash.s3_exclusion",
+    "DiscreteNash.s4_ge_exclusion",
+    "DiscreteNash.psd_obstruction_trace"
+  ],
+  "modules": [
+    "DiscreteNash"
+  ],
+  "axioms": {
+    "DiscreteNash.abs_energy_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.abs_energy_lt_of_sign_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.monotone_rearrangement_energy_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.twoSite_lambda_strictAnti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.twoSite_breakpoints": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.twoSite_attains": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.n1_sharp_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.n2_branch_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.n2_breakpoint_ineq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.s3_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.s4_ge_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DiscreteNash.psd_obstruction_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

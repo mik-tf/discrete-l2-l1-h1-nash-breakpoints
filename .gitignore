@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.lake/
+build/
+*.aux
+*.log
+*.mtl
+*.lint.json
+cert_O0
+cert_O2
+cert_ubsan
+cert

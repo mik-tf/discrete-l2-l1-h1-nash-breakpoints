@@ -1,0 +1,34 @@
+START=2026-12-30T18:54:13Z
+⚠ [18250/18260] Replayed DiscreteNash.Defs
+warning: DiscreteNash/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18260] Ran DiscreteNash.Defs:irArts
+warning: DiscreteNash/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18260] Replayed DiscreteNash.TwoSite
+warning: DiscreteNash/TwoSite.lean:114:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: DiscreteNash/TwoSite.lean:114:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [18256/18260] Built DiscreteNash.Exclusion (25s)
+✔ [18258/18260] Built DiscreteNash (5.0s)
+Build completed successfully (18260 jobs).
+'DiscreteNash.abs_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.abs_energy_lt_of_sign_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.monotone_rearrangement_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.twoSite_lambda_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.twoSite_breakpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.twoSite_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.n1_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.n2_branch_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.n2_breakpoint_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.s3_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.s4_ge_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteNash.psd_obstruction_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker DiscreteNash.Defs OK
+leanchecker DiscreteNash.Rearrangement OK
+leanchecker DiscreteNash.TwoSite OK
+leanchecker DiscreteNash.Exclusion OK
+END=2026-12-30T18:55:54Z

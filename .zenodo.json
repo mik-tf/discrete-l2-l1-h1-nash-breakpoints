@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-l2-l1-h1-nash-breakpoints",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>On the finite lattice {0, 1, ..., N} (N &gt;= 1) with left Dirichlet condition u_0 = 0 and free right endpoint, we determine the exact sharp constant C_N(lambda) and unique extremizers for the scale-invariant additive Nash / Gagliardo-Nirenberg inequality ‖u‖_2^2 &lt;= C_N(lambda)(E(u) + lambda ‖u‖_2 ‖u‖_1) across all N &gt;= 1 and lambda &gt;= 2/sqrt(5). For lambda &gt;= 2 (and all lambda &gt;= 0 at N = 1), C_N(lambda) = 1/(1 + lambda) is uniquely attained by the Kronecker delta. For N &gt;= 2 and lambda in [2/sqrt(5), 2], the two-site profile (0, ..., 0, t, 1) parameterized by t in [0, 1/2] yields an N-independent constant terminating at lambda(1/2) = 2/sqrt(5), C_N(2/sqrt(5)) = 5/8. Discrete monotone rearrangement and difference propagation exclude all supports s &gt;= 3, while an explicit negative-eigenvalue obstruction explains why naive fixed-size PSD relaxations fail.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "discrete Nash inequality",
+    "discrete Gagliardo-Nirenberg inequality",
+    "sharp constants",
+    "free-boundary problem",
+    "monotone rearrangement",
+    "exact breakpoints"
+  ],
+  "language": "eng"
+}

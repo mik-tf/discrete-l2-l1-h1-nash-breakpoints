@@ -1,0 +1,13 @@
+GCC 15.2.0 (x86_64): -O0 == -O2 == UBSan+ASan byte-identical (FMA=0, objdump verified)
+3102766ef3cb5136339b7b83b66e607cd156f9a2f728771de412f2608199591f  cert_O0_gcc15.out
+3102766ef3cb5136339b7b83b66e607cd156f9a2f728771de412f2608199591f  cert_O2_gcc15.out
+3102766ef3cb5136339b7b83b66e607cd156f9a2f728771de412f2608199591f  cert_ubsan_gcc15.out
+GCC 13.3.0 (x86_64): -O0 == -O2 byte-identical (FMA=0, objdump verified)
+3102766ef3cb5136339b7b83b66e607cd156f9a2f728771de412f2608199591f  cert_O0_gcc13.out
+3102766ef3cb5136339b7b83b66e607cd156f9a2f728771de412f2608199591f  cert_O2_gcc13.out
+[1/4] Two-site branch: 13 grid points + breakpoints (0, 1/4, 1/2) exact.
+[2/4] Exclusion of s = 3 and s >= 4: 61 rational checks confirm h^2 < 1/5.
+[3/4] Explicit N = 1 and N = 2 rational checks: 47 cases exact.
+[4/4] PSD obstruction at N = 2, t = 1/4: M_v v = 0, tr(M_v) = -1/3, w^T M_v w / ||w||^2 = -1/3.
+C99 CERTIFICATION PASS (zero libm, exact checked i128 rationals)
+SELFTEST PASS: positive control accepted, 4/4 sabotage mutants rejected.

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/discrete-l2-l1-h1-nash-breakpoints"
+license: CC-BY-4.0
+keywords:
+  - discrete Nash inequality
+  - discrete Gagliardo-Nirenberg inequality
+  - sharp constants
+  - free-boundary problem
+  - monotone rearrangement
+  - exact breakpoints
