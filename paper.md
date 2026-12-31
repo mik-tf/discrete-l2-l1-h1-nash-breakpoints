@@ -2,7 +2,7 @@
 title: "Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints"
 description: "We determine exact sharp constants and unique extremizers for the scale-invariant discrete L2-L1-H1 Nash / Gagliardo-Nirenberg inequality on finite paths {0,...,N} with u_0 = 0 across all N >= 1 and lambda >= 2/sqrt(5), proving exact one-site (lambda >= 2) and two-site ([2/sqrt(5), 2]) regimes via discrete monotone rearrangement and difference-propagation support exclusion."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 26D10 (primary); 39A12, 46E35, 49K21 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837400](https://doi.org/10.5281/zenodo.25837400). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -340,7 +340,7 @@ gcc -std=c99 -O2 -Wall -Wextra -Werror -pedantic \
 (cd lean && lake env leanchecker DiscreteNash.Exclusion)
 ```
 
-On the primary GCC 15.2.0 build, the C99 certifier produced byte-identical output across `-O0`, `-O2`, and `-fsanitize=undefined,address` with 0 FMA instructions (`objdump`), and passed secondary `-O0 == -O2` parity and `--selftest` mutation checks on GCC 13.3.0. The code and data are archived at https://github.com/mik-tf/discrete-l2-l1-h1-nash-breakpoints; the archived DOI is added in version 1.0.1.
+On the primary GCC 15.2.0 build, the C99 certifier produced byte-identical output across `-O0`, `-O2`, and `-fsanitize=undefined,address` with 0 FMA instructions (`objdump`), and passed secondary `-O0 == -O2` parity and `--selftest` mutation checks on GCC 13.3.0. The code and data are archived at https://github.com/mik-tf/discrete-l2-l1-h1-nash-breakpoints (DOI: 10.5281/zenodo.25837400).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

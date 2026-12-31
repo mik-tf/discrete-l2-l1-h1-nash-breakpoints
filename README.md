@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. Research paper (DOI to be added).
+Version 1.0.1, 2026-12-31. Research paper (DOI: [10.5281/zenodo.25837400](https://doi.org/10.5281/zenodo.25837400)).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837400.svg)](https://doi.org/10.5281/zenodo.25837400)
 
 On the finite lattice `{0, 1, ..., N}` (`N >= 1`) with left Dirichlet condition `u_0 = 0` and free right endpoint, this research paper establishes the exact sharp constants and unique extremizers (up to sign and scaling) for the scale-invariant additive Nash / Gagliardo-Nirenberg inequality `||u||_2^2 <= C_N(lambda) (E(u) + lambda ||u||_2 ||u||_1)` across all `N >= 1` and `lambda >= 2/sqrt(5)`.
 
@@ -41,7 +43,7 @@ The Lean 4 project builds with zero `sorry` and standard axioms only (`propext`,
 
 ## Cite as
 
-Michaël Perreault, *Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Discrete L2-L1-H1 Nash / Gagliardo-Nirenberg Inequality and Exact Free-Boundary Breakpoints*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
